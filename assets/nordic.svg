@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="770" viewBox="0 0 1200 770" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="sky" x1=".25" y1="0" x2=".08" y2=".54">
+      <stop stop-color="#6286b9"/><stop offset=".38" stop-color="#aac4e2"/><stop offset=".75" stop-color="#f8d7ca"/><stop offset="1" stop-color="#ffc297"/>
+    </linearGradient>
+    <radialGradient id="haze" cx="1" cy=".16" r=".84">
+      <stop stop-color="#ffdbc9" stop-opacity=".82"/><stop offset=".8" stop-color="#fdbab5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#ffe9cd" stop-opacity=".65"/><stop offset="1" stop-color="#ffe6d4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#a0b3d3"/><stop offset=".48" stop-color="#718ab3"/><stop offset="1" stop-color="#354e73"/>
+    </linearGradient>
+    <linearGradient id="front" x2="0" y2="1">
+      <stop stop-color="#294a70"/><stop offset="1" stop-color="#142941"/>
+    </linearGradient>
+    <path id="pine" d="M0 0l-4 17 2-1-5 11 4-1-6 12 5-2-8 14 6-2-8 14 8-2-10 13 15-2v6h3v-6l14 2-10-13 7 2-8-14 7 2-8-14 5 2-6-12 4 1-5-11 2 1Z"/>
+    <g id="stand">
+      <use href="#pine" transform="translate(0 28) scale(.8)"/><use href="#pine" transform="translate(19) scale(1.22)"/>
+      <use href="#pine" transform="translate(40 48) scale(.62)"/><use href="#pine" transform="translate(54 14) scale(1.1)"/>
+      <use href="#pine" transform="translate(72 38) scale(.8)"/><use href="#pine" transform="translate(88 22) scale(1.26)"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1200v770H0z"/>
+  <path fill="url(#haze)" d="M0 0h1200v770H0z"/>
+  <circle fill="url(#halo)" cx="1104" cy="83" r="202"/>
+  <circle fill="#fff3d9" cx="1104" cy="83" r="41"/>
+  <g fill="#fff" opacity=".72">
+    <circle cx="80" cy="52" r="1.6"/><circle cx="228" cy="22" r="1.4"/><circle cx="313" cy="63" r="1"/>
+    <circle cx="424" cy="33" r="1.1"/><circle cx="66" cy="144" r=".9"/><circle cx="608" cy="43" r="1.3"/>
+    <circle cx="761" cy="18" r="1.1"/><circle cx="747" cy="64" r="1.6"/><circle cx="910" cy="48" r=".9"/>
+    <path d="M161 27l1.4 6.6L169 35l-6.6 1.4L161 43l-1.4-6.6L153 35l6.6-1.4Z"/>
+  </g>
+  <path d="M0 118q25-6 69-4l127 5-74 2 103 7-225-2zm1020-29 77 4 103-2v10l-129-4 50-2z" fill="#fff5f4" opacity=".45"/>
+  <path fill="#9a9bb6" d="m0 284 56-29 37-38 33 11 52-53 56 42 50-73 37 32 60-28 29 65 100 32 118-43 27-29 259 9 79-54 100 14 42 34 29-6 36 22v289H0Z"/>
+  <path fill="#f9e5de" d="m19 274 37-19 37-38 33 11 52-53-21 35-36 28-26-4-10 4-17 19zm1031-92 43-40 42 34 29-6 36 22v7l-41-15-9 8-32-13-16-18z"/>
+  <path fill="#7087ac" d="m0 183 41 35 33 14 42 49 44 11 69 92 673-52 127-47 125-74 46-9v290H0Z"/>
+  <path fill="#ccd5df" d="m0 183 41 35 33 14 42 49-38-32-9-1-31-17-17-26-6 3-15-13zm1064 90 90-62 46-9v6l-40 12-22 27 9-21z"/>
+  <path fill="#546f98" d="m0 289 37-29 15 15 29 8 29 28 40-3 79 95 239-12 402 9 121-57 54-43 84-48 23 17 48-20v260H0Z"/>
+  <path fill="#c9cedb" d="m0 289 37-29 15 15 29 8 29 28-31-20-27-9-16-12-7 10-5-3zm1089-12 40-25 23 17 48-20v5l-49 24-24-16z"/>
+  <path fill="#395780" d="m0 339 26-10 49 29 59 41 132 45 688-23 60-36 66-12 86-54 34-6v167H0Z"/>
+  <path fill="url(#water)" d="M0 465h1200v305H0Z"/>
+  <g fill="#f1d2c5" opacity=".54"><path d="M1106 473h83l-62 2zm-15 17h75l-19 1.3zm8 14h39l-20 1zm-22 29h106l-36 2zM3 481h78l-20 1.4zm24 14h97l-67 2zm-10 22h40l-18 2z"/></g>
+  <path fill="#28476e" d="m0 389 19 3 49 30 43 34 98 35-209-6zm1200-24-78 45-74 22-24 33 176-4Z"/>
+  <g fill="url(#front)">
+    <path d="m0 479 33 16 42 84 53 38 70 14 82 54 157 49-437-7zm1200 25-48 45-57 17-97 94-178 54 380 20Z"/>
+  </g>
+  <g fill="#1d3657">
+    <use href="#stand" transform="translate(-12 397) scale(1.6 1.8)"/><use href="#stand" transform="translate(27 474) scale(1.3)"/>
+    <use href="#stand" transform="translate(1207 471) scale(-1.25 1.39)"/><use href="#stand" transform="translate(1168 505) scale(-1.1 1.1)"/>
+    <path d="M0 532Q162 643 380 692L710 751l-458 19H0zm1200 8-249 116-334 88 365 26h218Z"/>
+  </g>
+  <g fill="#102840">
+    <use href="#stand" transform="translate(-20 441) scale(2.2 2.8)"/><use href="#stand" transform="translate(29 568) scale(2.1 2)"/>
+    <use href="#stand" transform="translate(1206 446) scale(-2.3 3.3)"/><use href="#stand" transform="translate(1061 575) scale(-2.15 2.15)"/>
+    <path d="m0 608 240 87 102 9 95 20 85 2 62 8 218-16 165-44 233-60v156H0Z"/>
+  </g>
+</svg>

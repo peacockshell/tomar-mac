@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 374 94" width="374" height="94" role="img" aria-label="Tomar">
+  <g fill="none" stroke="#f7f5f1" stroke-width="12" stroke-linecap="round">
+    <path d="M23 7v56c0 13 10 24 24 24M6 35h38M147 87V57c0-29 44-29 44 0v30M191 57c0-29 44-29 44 0v30M315 35v52M343 87V59c0-13 10-24 24-24"/>
+    <circle cx="92" cy="61" r="26"/><circle cx="289" cy="61" r="26"/>
+  </g>
+  <circle fill="#a5c9f5" cx="92" cy="61" r="12"/>
+</svg>
